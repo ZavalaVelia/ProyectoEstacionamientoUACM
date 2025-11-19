@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* =======================
+   FONDO GENERAL
+======================= */
+.body-generico {
+    background: linear-gradient(to bottom right, #ffffff, #6e003b);
+    background-size: cover;
+    background-attachment: fixed;
+    padding-top: 40px;
+}
+
+
+.body-index {
+    background: url('../imagenes/estacionamiento.png') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff !important;
+}
+
+/* Para login */
+.body-login {
+    background: url('../imagenes/estacionamiento.png') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff !important;
+}
+/* Para registro */
+.body-registro {
+    background: url('../imagenes/admin.png') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff !important;
+}
+/* Dashboard */
+.body-dashboard {
+    background: url('../imagenes/admin.png') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff !important;
+}
+/* Vehículos */
+.body-vehiculos {
+    background: url('../imagenes/registro.png') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff !important;
+}
+/* Entrada/Salida */
+.body-entrada {
+    background: url('../imagenes/registro.png') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff !important;
+}
+/* Admin */
+.body-admin {
+    background: url('../imagenes/admin.png') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff !important;
+}
+
+/* ============================= */
+/*  TARJETA TRANSPARENTE (GLASS) */
+/* ============================= */
+
+.contenedor-glass {
+    max-width: 420px;
+    margin: 100px auto;
+    padding: 30px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 1px solid rgba(255,255,255,0.2);
+    color: #fff;
+    text-align: center;
+}
+
+/* ============================= */
+/* COLORES GUINDA + BLANCO       */
+/* ============================= */
+
+/* Botón guinda */
+.btn-guinda {
+    background-color: #7A0A2A;
+    border-color: #7A0A2A;
+    color: #fff;
+}
+
+.btn-guinda:hover {
+    background-color: #5e0820;
+    border-color: #5e0820;
+    color: #fff;
+}
+
+.texto-blanco {
+    color: #fff !important;
+}
+.barra-guinda {
+    background-color: #6e003b !important;
+    padding: 10px;
+}
+
+/* =======================
+   TABLAS
+======================= */
+.table-dark th, .table-dark td {
+    color: white;
+}
